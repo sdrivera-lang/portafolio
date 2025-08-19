@@ -1,0 +1,44 @@
+.stacks {
+    margin-top: 20px;
+}
+
+.stacks h3 {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.stacks ul {
+    list-style: none;
+
+    display: flex;
+    gap: 10px;
+}
+
+.stacks ul li {
+    border: 1px solid black;
+    border-radius: 3px;
+    padding: 7px 20px;
+    margin-top: 10px;
+}
+
+.html {
+    background-color: rgb(255, 153, 0);
+    color: white;
+    font-weight: 600;
+}
+.css {
+    background-color: rgb(255, 242, 0);
+    color: white;
+    font-weight: 600;
+}
+.win {
+    background-color: rgb(200, 255, 0);
+    color: white;
+    font-weight: 600;
+}
+.code {
+    background-color: rgb(77, 255, 0);
+    color: white;
+    font-weight: 600;
+}
+
